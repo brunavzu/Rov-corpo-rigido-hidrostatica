@@ -19,17 +19,6 @@ Sem separação vertical (BG = 0 cm), o ROV não gera momento restaurador e perm
 - [`rov_hidrostatica .ipynb`](<./rov_hidrostatica .ipynb>) — Notebook com a implementação, testes e gráficos no Google Colab.
 - [`body.py`](./body.py) — Módulo Python implementado pela equipe (`rigid_body_mass` e `restoring_g`).
 - [`Relatório Hidrostática.pdf`](<./Relatório Hidrostática.pdf>) — Relatório técnico completo.
-
-## Tecnologias Utilizadas
-- Python 3
-- Google Colab
-- NumPy, Matplotlib e Pytest
-
-## Arquivos do Repositório
-- [`rov_hidrostatica .ipynb`](<./rov_hidrostatica .ipynb>) — Notebook com a implementação, testes e gráficos no Google Colab.
-- [`body.py`](./body.py) — Módulo Python implementado pela equipe (`rigid_body_mass` e `restoring_g`).
-- [`Relatório Hidrostática.pdf`](<./Relatório Hidrostática.pdf>) — Relatório técnico completo.
-
 ## Tecnologias Utilizadas
 - Python 3
 - Google Colab
